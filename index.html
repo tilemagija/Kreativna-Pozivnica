@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Креативна Позивница - Ручна Израда</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#f3eada',
+              teal: '#008f7a',
+              'dark-green': '#002d1e',
+              lavender: '#d38dff',
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'serif'],
+              sans: ['"Montserrat"', 'sans-serif'],
+            },
+            animation: {
+              'scroll-y': 'scrollY 40s linear infinite',
+              'scroll-y-reverse': 'scrollYReverse 45s linear infinite',
+            },
+            keyframes: {
+              scrollY: {
+                '0%': { transform: 'translateY(0)' },
+                '100%': { transform: 'translateY(-50%)' },
+              },
+              scrollYReverse: {
+                '0%': { transform: 'translateY(-50%)' },
+                '100%': { transform: 'translateY(0)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      /* Hide scrollbar for Chrome, Safari and Opera */
+      .no-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
+      /* Hide scrollbar for IE, Edge and Firefox */
+      .no-scrollbar {
+          -ms-overflow-style: none;  /* IE and Edge */
+          scrollbar-width: none;  /* Firefox */
+      }
+      
+      /* Custom Scrollbar for Manual Mode */
+      .scrollbar-custom::-webkit-scrollbar {
+        width: 6px;
+      }
+      .scrollbar-custom::-webkit-scrollbar-track {
+        background: #f3eada; /* cream */
+      }
+      .scrollbar-custom::-webkit-scrollbar-thumb {
+        background-color: #008f7a; /* teal */
+        border-radius: 10px;
+      }
+      /* Firefox */
+      .scrollbar-custom {
+        scrollbar-width: thin;
+        scrollbar-color: #008f7a #f3eada;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^18.3.1/",
+    "react": "https://aistudiocdn.com/react@^18.3.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^18.3.1/"
+  }
+}
+</script>
+</head>
+  <body class="bg-cream text-dark-green font-sans antialiased selection:bg-lavender selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  </body>
+</html>
